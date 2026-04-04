@@ -4,6 +4,9 @@
 🔗 Live Demo:
 👉 https://foodi-pi-ten.vercel.app/
 
+<img width="1345" height="628" alt="image" src="https://github.com/user-attachments/assets/8752c55c-773e-438e-8ec1-ff687277eebf" />
+
+
 📖 Overview
 
 Foodi is a modern, responsive, and interactive Fast Food Cloud Restaurant website built using HTML, CSS, and JavaScript.
